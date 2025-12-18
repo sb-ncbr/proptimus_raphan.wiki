@@ -15,12 +15,12 @@ is defined for each protein residue. PROPTIMUS RAPHAN is an iterative method. Ea
 
 **1. Construction of residual substructures:** A residual substructure is created for
 each non-converged residue. The residual substructure includes all atoms that are
-within 6 ˚A to at least one optimised atom of this residue. Moreover, a minimum set
+within 6 Å to at least one optimised atom of this residue. Moreover, a minimum set
 of other atoms is included to ensure that only bonds between two carbon atoms are
 cut. Atoms of each residual substructure that do not belong to the optimised
 atoms of the specific residue are divided into two groups:
 
-* *Flexible atoms* are all atoms that are closer than 4 ˚A to at least one optimised
+* *Flexible atoms* are all atoms that are closer than 4 Å to at least one optimised
   atom and are not alpha carbons.
 * *Constrained atoms* are the remaining atoms of the residual substructure that
   belong to neither the optimised nor the flexible atoms.
@@ -101,7 +101,7 @@ atoms are shown in Figure 3.
 
 
 <img alt="1764930596806" src="https://github.com/user-attachments/assets/56b21c68-1798-4bd7-a67b-56df8dee96f2" />
-**Figure 3:** The structure with the worst MAD of atomic positions with less than a thousand atoms from the testing dataset with UniProtKB AC P83224 optimised by PROPTIMUS RAPHAN GFN-FF (blue) and PROPTIMUS RAPHAN GFN-FF + GFN-FFCα (red). The MAD of atomic positions for this structure is 0.075 ˚A. While most atoms are in good agreement, the atoms of residues CYS9 and GLY8 differ (red circle). The [Mol*](https://academic.oup.com/nar/article/49/W1/W431/6270780?login=false) visualisation software was used to create the figure.
+**Figure 3:** The structure with the worst MAD of atomic positions with less than a thousand atoms from the testing dataset with UniProtKB AC P83224 optimised by PROPTIMUS RAPHAN GFN-FF (blue) and PROPTIMUS RAPHAN GFN-FF + GFN-FFCα (red). The MAD of atomic positions for this structure is 0.075 Å. While most atoms are in good agreement, the atoms of residues CYS9 and GLY8 differ (red circle). The [Mol*](https://academic.oup.com/nar/article/49/W1/W431/6270780?login=false) visualisation software was used to create the figure.
 
 
 # Comparison of optimisation times

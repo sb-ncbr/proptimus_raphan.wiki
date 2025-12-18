@@ -59,9 +59,9 @@ Prot sequences. The dataset contained 480 structures (SET_ORIG). Having the SET_
 
 * Optimisation using GFN-FFCα method. The subjected set of structures will be
 further denoted as SET_Cα.
-* Optimisation using PROPTIMUS RAPHANGFN-FF method. The subjected set of
+* Optimisation using PROPTIMUS RAPHAN GFN-FF method. The subjected set of
 structures will be further denoted as SET_RAPHAN.
-* Optimisation using PROPTIMUS RAPHANGFN-FF method and a subsequent one
+* Optimisation using PROPTIMUS RAPHAN GFN-FF method and a subsequent one
 using the GFN-FFCα method. The subjected set of structures will be further
 denoted as SET_RAPHAN+Cα.
 
@@ -70,7 +70,7 @@ denoted as SET_RAPHAN+Cα.
 
 
 
-**Table 1:** Comparison of SETRAPHAN+Cα with other sets of structures SET_Cα,
+**Table 1:** Comparison of SET_RAPHAN+Cα with other sets of structures SET_Cα,
 SET_RAPHAN and SET_ORIG. Mean absolute deviation of atom positions, bond lengths, bond angles, dihedral angles and four characteristic dihedral angles are included.
 
 |                               | SET_Cα vs.                   | SET_RAPHAN vs.               | SET_ORIG vs.                 |
@@ -96,7 +96,7 @@ than GFN-FFCα does.
 
 
 For visual comparison, the structure with the worst MAD of atomic positions
-between structures from SETRAPHAN and SETRAPHAN+Cα with less than a thousand
+between structures from SET_RAPHAN and SET_RAPHAN+Cα with less than a thousand
 atoms are shown in Figure 3.
 
 
